@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o PhantomUI-v3.zip
+      -       - run: unzip -o PhantomUI-v5.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
